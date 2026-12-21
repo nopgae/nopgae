@@ -49,7 +49,7 @@ Applied Data Science, Penn State (B.S. 2025) · back in Seoul after 13 years in 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[used-car-compare](https://github.com/nopgae/used-car-compare)** | Government vehicle auction prices (~79K records): daily pipeline → walk-forward validated price estimate (median error 24–27%) → web app → MCP server (6 tools, incl. doc search with quote verification) + Agent Skill. [Replays of real agent runs](https://nopgae.github.io/used-car-compare/agent/) | TypeScript · Next.js · MySQL · MCP · Actions |
+| **[used-car-compare](https://github.com/nopgae/used-car-compare)** | Government vehicle auction prices (~79K records): daily pipeline → walk-forward validated price estimate (median error 24–27%) → web app → MCP server (7 tools, incl. doc search with quote verification) + Agent Skill. [Replays of real agent runs](https://nopgae.github.io/used-car-compare/agent/) | TypeScript · Next.js · MySQL · MCP · Actions |
 | **[job-apply-agent](https://github.com/nopgae/job-apply-agent)** | Job-search automation where the model is checked in code: requirement matching whose quoted evidence must exist in a facts ledger, and a claim checker with an eval set and CI (recall 0.52 → 0.72). Submissions stay human-approved | Python · claude -p · Actions |
 | **[agent-orchestration-casebook](https://github.com/nopgae/agent-orchestration-casebook)** | How I run leader / worker / auditor Claude Code sessions, and four incidents with the rule or code that fixed each | Claude Code |
 | **[claude-plugins](https://github.com/nopgae/claude-plugins)** | My skills and MCP servers packaged as a Claude Code plugin marketplace — install with two commands; validated and install-tested | Claude Code plugins · MCP |
