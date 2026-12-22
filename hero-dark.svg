@@ -9,19 +9,19 @@
 @keyframes draw{from{stroke-dashoffset:70}to{stroke-dashoffset:0}}
 @keyframes show{from{opacity:0}to{opacity:1}}}
 </style>
-<g class="s" fill="#eaf0fa">
+<g class="s" fill="#f2f4ef">
 <text x="0" y="58" font-size="60" font-weight="800" letter-spacing="-2">Jongin Choi</text>
-<text x="350" y="58" font-size="30" font-weight="500" fill="#9aa9c0">최종인</text>
+<text x="350" y="58" font-size="30" font-weight="500" fill="#a3aba6">최종인</text>
 <text x="0" y="108" font-size="29" font-weight="500">I build AI agents, and the code that checks them.</text>
 </g>
-<rect x="0" y="144" width="840" height="256" rx="6" fill="#131d2e"/>
-<g class="s" font-size="22" fill="#9aa9c0">
+<rect x="0" y="144" width="840" height="256" rx="6" fill="#181d20"/>
+<g class="s" font-size="22" fill="#a3aba6">
 <text x="28" y="190">Job asks for</text><text x="28" y="246">Model says</text><text x="28" y="302">Model quotes</text><text x="28" y="364">Code says</text>
 </g>
-<path d="M28 326H812" stroke="#2b3a52" stroke-width="2"/>
-<g class="m" font-size="23" fill="#eaf0fa">
+<path d="M28 326H812" stroke="#343c40" stroke-width="2"/>
+<g class="m" font-size="23" fill="#f2f4ef">
 <text x="200" y="190">Kubernetes in production</text>
-<text x="200" y="246" fill="#82b4ff" font-weight="700">met</text>
+<text x="200" y="246" fill="#93a2ff" font-weight="700">met</text>
 <path class="strike" d="M194 239H248" stroke="#ff7d66" stroke-width="4" stroke-linecap="round"/>
 <text x="200" y="302">"ran a Kubernetes cluster"</text>
 <g class="fix" fill="#ff7d66" font-weight="700"><text x="200" y="364">unmet: quote not in my facts file</text></g>

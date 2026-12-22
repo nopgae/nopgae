@@ -2,8 +2,8 @@
 from pathlib import Path
 
 THEMES: dict[str, dict[str, str]] = {
-    "light": {"ink": "#10203a", "mute": "#56657d", "line": "#cfd8e6", "panel": "#eef3fa", "pen": "#c8321f", "ok": "#1f5fbf"},
-    "dark": {"ink": "#eaf0fa", "mute": "#9aa9c0", "line": "#2b3a52", "panel": "#131d2e", "pen": "#ff7d66", "ok": "#82b4ff"},
+    "light": {"ink": "#111513", "mute": "#5a625d", "line": "#d3d7cd", "panel": "#f3f4ef", "pen": "#c8321f", "ok": "#2438e0"},
+    "dark": {"ink": "#f2f4ef", "mute": "#a3aba6", "line": "#343c40", "panel": "#181d20", "pen": "#ff7d66", "ok": "#93a2ff"},
 }
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
